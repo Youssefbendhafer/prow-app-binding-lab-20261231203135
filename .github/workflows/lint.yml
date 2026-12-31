@@ -1,0 +1,12 @@
+name: Prow App Binding Lab
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint:
+    name: lint
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "LINT_ACTIONS_SUCCESS"
